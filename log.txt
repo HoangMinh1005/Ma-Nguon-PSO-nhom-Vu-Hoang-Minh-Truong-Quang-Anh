@@ -1,0 +1,20 @@
+16:21:35
+Population size: 100
+nxgenerated.500:nsga2:10:Generation number 0
+{"wspr": 0.2839487612356893, "index": 4, "wmak": 0.3063652824505405, "spread": 0.2839487612356893, "makespan": 88.23320134575567, "wres": 0, "total": 0.19677134789540993, "resources": 0}
+16:21:46
+Population size: 100
+nxgenerated.500:nsga2:10:Generation number 1
+{"wspr": 0.2839487612356893, "index": 4, "wmak": 0.3063652824505405, "spread": 0.2839487612356893, "makespan": 88.23320134575567, "wres": 0, "total": 0.19677134789540993, "resources": 0}
+16:21:58
+Population size: 100
+nxgenerated.500:nsga2:10:Generation number 2
+{"wspr": 0.2839487612356893, "index": 4, "wmak": 0.3063652824505405, "spread": 0.2839487612356893, "makespan": 88.23320134575567, "wres": 0, "total": 0.19677134789540993, "resources": 0}
+16:22:09
+Population size: 100
+nxgenerated.500:nsga2:10:Generation number 3
+{"wspr": 0.2839487612356893, "index": 4, "wmak": 0.3063652824505405, "spread": 0.2839487612356893, "makespan": 88.23320134575567, "wres": 0, "total": 0.19677134789540993, "resources": 0}
+16:22:21
+Population size: 100
+nxgenerated.500:nsga2:10:Generation number 4
+{"wspr": 0.2839487612356893, "index": 4, "wmak": 0.3063652824505405, "spread": 0.2839487612356893, "makespan": 88.23320134575567, "wres": 0, "total": 0.19677134789540993, "resources": 0}
